@@ -1,0 +1,23 @@
+# Keil MDK build output
+Objects/
+Listings/
+
+# Compiler and linker generated files
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.htm
+*.lst
+
+# Keil user-specific settings
+*.uvoptx
+*.uvguix*
+# Keil debug configuration
+DebugConfig/
