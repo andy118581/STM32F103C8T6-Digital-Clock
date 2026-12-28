@@ -9,7 +9,7 @@ An embedded digital clock project developed using the STM32F103C8T6 microcontrol
 [Watch STM32F103C8T6 Digital Clock Demo](https://youtu.be/m6a9TRNEBNc)
 
 
-\## 1. Hardware Platform
+## 1. Hardware Platform
 
 
 
@@ -39,7 +39,7 @@ An embedded digital clock project developed using the STM32F103C8T6 microcontrol
 
 
 
-\## 2. Features
+## 2. Features
 
 
 
@@ -53,11 +53,10 @@ An embedded digital clock project developed using the STM32F103C8T6 microcontrol
 
 \- \*\*Light Detection:\*\* Uses a photoresistor module to control OLED display behavior according to ambient brightness.
 
-\- \*\*Buzzer Alarm:\*\* Integrates a buzzer for alarm notification.
 
 
 
-\## 3. Peripheral Implementation
+## 3. Peripheral Implementation
 
 
 
@@ -65,7 +64,7 @@ An embedded digital clock project developed using the STM32F103C8T6 microcontrol
 
 |---|---|
 
-| GPIO | Controls LEDs, buttons, buzzer, and OLED signal lines |
+| GPIO | buttons and OLED signal lines |
 
 | RCC | Configures the system clock |
 
@@ -81,7 +80,7 @@ An embedded digital clock project developed using the STM32F103C8T6 microcontrol
 
 
 
-\## 4. Project Structure
+## 4. Project Structure
 
 
 
@@ -141,11 +140,11 @@ STM32 電子時鐘專題/
 
 
 
-\## 5. Technical Highlights
+## 5. Technical Highlights
 
 
 
-\### Timer and Interrupt Handling
+### Timer and Interrupt Handling
 
 \- Configures timer peripherals to generate periodic interrupts.
 
@@ -155,7 +154,7 @@ STM32 電子時鐘專題/
 
 
 
-\### GPIO-Based Software I2C
+### GPIO-Based Software I2C
 
 \- Implements OLED communication using GPIO-controlled SCL and SDA signals.
 
@@ -165,7 +164,7 @@ STM32 電子時鐘專題/
 
 
 
-\### State Machine Design
+### State Machine Design
 
 \- Implements a state machine for button-based time adjustment.
 
@@ -173,15 +172,15 @@ STM32 電子時鐘專題/
 
 
 
-\### Hardware Integration
+### Hardware Integration
 
-\- Integrates OLED display, buttons, buzzer, and photoresistor module.
+\- Integrates OLED display, buttons, and photoresistor module.
 
 \- Combines peripheral control and application logic into a functional embedded project.
 
 
 
-\## 6. Development Environment
+## 6. Development Environment
 
 
 
@@ -199,7 +198,7 @@ To build the project, open `Project.uvprojx` with Keil MDK, compile the source f
 
 
 
-\## 7. Learning Objectives
+## 7. Learning Objectives
 
 
 
