@@ -4,6 +4,9 @@
 
 An embedded digital clock project developed using the STM32F103C8T6 microcontroller and C language. This project demonstrates fundamental MCU peripheral control, interrupt handling, GPIO-based Software I2C communication, and state machine design.
 
+## Demo Video
+
+[Watch STM32F103C8T6 Digital Clock Demo](https://youtu.be/m6a9TRNEBNc)
 
 
 \## 1. Hardware Platform
